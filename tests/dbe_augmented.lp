@@ -1,0 +1,9 @@
+arg(p;q;r).
+att(p,q).
+sup(r,q).
+agent(a;b).
+time(0;1).
+holds(a,b_arg(p,active),0).
+holds(a,-b_arg(r,active),0).
+holds(a,-b_att(p,q,active),1).
+holds(a,-b_sup(r,q,active),1).
