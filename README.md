@@ -87,11 +87,6 @@ For example, to compute the s-preferred extensions of a test instance, run the f
 clingo tests/conflict_support.lp ext/s_preferred.lp 0
 ```
 
-Further instructions and expected results are provided in:
-
-- [`tests/README.txt`](tests/README.txt)
-- [`tests/DBE_TESTS_README.txt`](tests/DBE_TESTS_README.txt)
-
 ## Experimental Evaluation
 
 The implementation of the experimental evaluation is provided in the `experiment/` directory.
