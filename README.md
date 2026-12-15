@@ -1,5 +1,7 @@
 # Answer Set Programming (ASP)-based Dialogue Verification
 
+- The related paper is undergoing review.
+
 ## Verification of manipulation and dishonesty in argumentation dialogues
 
 This repository provides an Answer Set Programming (ASP) encoding for modeling and verifying belief dynamics, dishonesty, and manipulation in argumentation dialogues.
