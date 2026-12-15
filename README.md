@@ -182,7 +182,7 @@ Brännström, A., Sakama, C., & Nieves, J. C. (2026). Manipulation Dialogue Veri
 ```bibtex
 @software{Brannstrom_Manipulation_Dialogue_Verification_ASP_2026,
   author = {Brännström, Andreas and Sakama, Chiaki and Nieves, Juan Carlos},
-  month = {04},
+  month = {12},
   title = {{Manipulation Dialogue Verification in ASP}},
   url = {https://github.com/AndreasbCS/argbel},
   version = {2.0},
