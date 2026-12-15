@@ -280,13 +280,6 @@ indirect_influence(A, B, P, Q, T) :-
 %% Subprogram: Manipulation
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-%successful_manipulation(A, B, X, Tc) :-
-%    intent(A, B, X, T1, _),
-%    belief_change(B, X, _, _),
-%    indirect_influence(A, B, _, X, Tc),
-%    agent(A), agent(B), arg(X), time(T1), time(Tc),
-%    T1 <= Tc.
-
 successful_manipulation(A, B, X, Tb+1) :-
     intent(A, B, X, Ti, Tb+1),
     belief_change(B, X, Tb, disbelief_to_belief),
