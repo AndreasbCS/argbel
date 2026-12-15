@@ -14,8 +14,6 @@ The repository also includes additional dialogue examples, encodings of argument
 
 - `argbel.lp`: General ASP encoding for belief dynamics, dishonesty, and manipulation in argumentation dialogues.
 - `argbel_chatbot.lp`: ASP encoding of the chatbot-user dialogue scenario.
-- `argbel_dialogue*.lp`: Additional dialogue encodings.
-- `dialogue*.lp`: Additional dialogue examples.
 - `ext/`: ASP encodings of argumentation semantics.
 - `tests/`: Test cases for the ASP implementation.
 - `experiment/`: Dataset, Python scripts, prompts, and experimental evaluation.
